@@ -1,0 +1,16 @@
+
+h1,h2 {
+    color: blueviolet;
+}
+div>p {
+    color: firebrick;
+}
+.box li {
+    color: aqua;
+}
+li.done {
+    color: red;
+}
+p.done {
+    font-size: 0.5rem;
+}
