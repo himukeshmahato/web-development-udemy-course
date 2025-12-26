@@ -1,0 +1,42 @@
+h1 {
+    color: black;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+body {
+    background-color: black;
+
+    text-align: center;
+    
+
+}
+
+#nav {
+    background-color: yellow;
+}
+
+.mid {
+    background-color: aliceblue     ;
+    height: 20vh;
+    width:80vh;
+    margin-left: 70vh;
+}
+
+form {
+    margin-top: 5vh;
+    margin-bottom: 15vh;
+
+
+}
+
+.btn {
+    margin-top: 10vh;
+}
+
+.btn-up 
+{
+    margin-left: 0%;
+    height: 10vh;
+    width: 10vh;
+    border-radius: 10px;
+}
